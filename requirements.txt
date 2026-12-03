@@ -1,0 +1,8 @@
+torch
+transformers[torch]
+peft
+trl
+datasets
+accelerate
+gradio
+huggingface_hub

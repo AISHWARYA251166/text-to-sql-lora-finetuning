@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+cpu_lora_outputs/
+qwen0.5b-sql-lora/
+.env
