@@ -19,3 +19,19 @@ Supervised Fine-Tuning (SFT) of `Qwen/Qwen2.5-0.5B-Instruct` using Low-Rank Adap
 │   └── app.py         # Launches Gradio base vs. fine-tuned UI with SQLite validator
 ├── requirements.txt   # Core Python dependencies
 └── .gitignore         # Excludes generated datasets, checkpoints, and adapter weights
+
+
+## Quickstart
+
+```bash
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Prepare training and validation datasets
+python src/data_prep.py
+
+# 3. Fine-tune the LoRA adapter
+python src/train.py
+
+# 4. Launch the Gradio comparison app
+python src/app.py
